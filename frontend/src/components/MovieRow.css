@@ -1,0 +1,48 @@
+.movie-row {
+  margin: 30px 0;
+  padding: 0 30px;
+}
+
+.row-title {
+  color: white;
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 18px;
+}
+
+.row-movies {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 10px 0 20px;
+  scrollbar-width: thin;
+  scrollbar-color: #555 transparent;
+}
+
+.row-movies .movie-card {
+  flex: 0 0 180px;
+}
+
+.row-movies::-webkit-scrollbar {
+  height: 6px;
+}
+
+.row-movies::-webkit-scrollbar-thumb {
+  background: #555;
+  border-radius: 10px;
+}
+
+@media (max-width: 600px) {
+  .movie-row {
+    padding: 0 15px;
+  }
+
+  .row-title {
+    font-size: 20px;
+  }
+
+  .row-movies .movie-card {
+    flex: 0 0 140px;
+  }
+}
